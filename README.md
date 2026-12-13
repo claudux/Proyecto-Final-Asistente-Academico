@@ -101,9 +101,12 @@ servicio se publica solo en las interfaces locales del equipo.
 
 ## Video demostrativo
 
-El video de dos minutos presenta el Asistente Académico y muestra cómo ayuda
+La demostración presenta el Asistente Académico y muestra cómo ayuda
 a consultar indicadores y definiciones con sus fuentes. Recorre el arranque
 con Docker, la consulta documental con Gemini y Chroma, y el registro que
 vincula la respuesta con los fragmentos recuperados. También muestra el
 bloqueo de una solicitud por el filtro de seguridad, la validación de una
 entrada vacía y los límites de la aplicación.
+
+- [Video 1 · Presentación del proyecto final](https://drive.google.com/file/d/1mFh595KFsw_P0cDzN5MjoL4K9B2gnp_m/view?usp=sharing)
+- [Video 2 · Preguntas adicionales](https://drive.google.com/file/d/1SbP7t-hlSDPP7sPyDnS6bggnF0RIFVpP/view?usp=sharing)

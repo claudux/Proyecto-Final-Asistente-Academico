@@ -16,7 +16,7 @@
 | R10 | Plantilla sin credenciales y exclusión de `.env` del repositorio y del contexto de construcción. |
 | R11 | Dos servicios Compose y volúmenes para el índice y las trazas. |
 | R12 | Registro JSONL correlacionado con la respuesta. Muestra latencias, tokens y costo estimado cuando corresponde. |
-| R13 | [Resumen de la demostración de dos minutos](../README.md#video-demostrativo). |
+| R13 | [Presentación del proyecto final y video de preguntas adicionales](../README.md#video-demostrativo). |
 
 ## Validación de la copia final
 
