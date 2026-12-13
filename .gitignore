@@ -1,0 +1,31 @@
+# Entorno virtual
+venv/
+.venv/
+.venv-viejo/
+env/
+
+# Variables de entorno (secretos, nunca se sube)
+.env
+.env.*
+!.env.example
+
+# Cachés y compilados de Python
+__pycache__/
+.pytest_cache/
+/.rag-test-*/
+*.py[cod]
+*.egg-info/
+
+# Archivos del sistema operativo y del editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+/logs/
+
+# Índice y estado local regenerables
+/rag/almacen/
+/rag/estado_local/

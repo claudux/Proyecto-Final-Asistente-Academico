@@ -1,0 +1,33 @@
+name: proyecto-final-asistente-academico
+
+services:
+  api:
+    build: .
+    image: proyecto-final-asistente-academico/api:1.0.0
+    environment:
+      SERVICIO_MODO: ${SERVICIO_MODO:-local}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      GEMINI_PRECIO_ENTRADA_POR_MILLON: ${GEMINI_PRECIO_ENTRADA_POR_MILLON:-}
+      GEMINI_PRECIO_SALIDA_POR_MILLON: ${GEMINI_PRECIO_SALIDA_POR_MILLON:-}
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    volumes:
+      - indice_rag:/app/rag/almacen
+      - registros:/app/logs
+
+  interfaz:
+    build: ./interfaz
+    image: proyecto-final-asistente-academico/interfaz:1.0.0
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:${INTERFAZ_PORT:-8080}:8000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  indice_rag:
+  registros:
+
