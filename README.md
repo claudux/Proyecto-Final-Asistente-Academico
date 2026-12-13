@@ -62,9 +62,9 @@ Repite la consulta de retención desde la interfaz. Comprueba que aparezca
 docker compose exec -T api python -m api.observabilidad
 ```
 
-El volumen de registros conserva `logs/consultas.jsonl`. Incluye estado,
-traza, latencias y consumo informado. La pregunta fija de la demo se
-conserva para reproducir la evidencia. Para las demás se guarda su longitud.
+El volumen de registros conserva `logs/consultas.jsonl` con el estado,
+la traza, las latencias y el consumo informado. Solo la consulta documental
+de demostración conserva su texto. Para las demás se guarda su longitud.
 
 ## 4. Ejecutar las pruebas
 
@@ -93,8 +93,17 @@ Compose conserva el índice y los registros en sus volúmenes.
 ## Arquitectura y entrega
 
 - [Arquitectura, flujo y decisiones](docs/arquitectura.md)
-- [Rúbrica, capturas y guion de dos minutos](docs/gate3.md)
+- [Evidencia de validación del Gate 3](docs/gate3.md)
 
 **Límites.** Datos ficticios, filtros por patrones y fundamentación parcial.
 Algunas cifras y afirmaciones cualitativas requieren revisión humana. El
 servicio se publica solo en las interfaces locales del equipo.
+
+## Video demostrativo
+
+El video de dos minutos presenta el Asistente Académico y muestra cómo ayuda
+a consultar indicadores y definiciones con sus fuentes. Recorre el arranque
+con Docker, la consulta documental con Gemini y Chroma, y el registro que
+vincula la respuesta con los fragmentos recuperados. También muestra el
+bloqueo de una solicitud por el filtro de seguridad, la validación de una
+entrada vacía y los límites de la aplicación.
